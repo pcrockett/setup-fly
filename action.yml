@@ -5,10 +5,10 @@ description: 'Installs flyctl in your GitHub workflows'
 inputs:
   version:
     description: 'Version to install, ex: 0.4.61'
-    default: '0.5.42'
+    default: '0.5.46'
   checksum:
     description: 'SHA256 checksum of download artifact'
-    default: 'd6f84b79fc986403c0f569b55164e59348d80d2a6645ca618a507b7e3c658493'
+    default: '9529fcc05a0538c3020273945435e963c912160e62e1cff485be68d4b44a074f'
 
 runs:
   using: "composite"
